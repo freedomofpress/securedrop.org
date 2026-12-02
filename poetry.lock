@@ -748,14 +748,14 @@ files = [
 
 [[package]]
 name = "django"
-version = "5.2.19"
+version = "5.2.20"
 description = "A high-level Python web framework that encourages rapid development and clean, pragmatic design."
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "dev"]
 files = [
-    {file = "django-5.2.19-py3-none-any.whl", hash = "sha256:5965d974a5218a2b68a11dd1276434707f23886525c23f0598eccedaf4f4ca00"},
-    {file = "django-5.2.19.tar.gz", hash = "sha256:ad03d8abc51dbff95ebf34b27123cf0c26a3b62db7ba0cd520783686362533d1"},
+    {file = "django-5.2.20-py3-none-any.whl", hash = "sha256:3b06f7a4843dea6bc14e33daf2044a40dc6df8c2105765ea03a29c64b61be0e0"},
+    {file = "django-5.2.20.tar.gz", hash = "sha256:37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57"},
 ]
 
 [package.dependencies]
@@ -1257,6 +1257,24 @@ files = [
 [package.dependencies]
 packaging = ">=20"
 platformdirs = ">=4.3.6"
+
+[[package]]
+name = "fpf-wagtail-common"
+version = "0.4.0"
+description = "Shared Wagtail extensions for Freedom of the Press Foundation"
+optional = false
+python-versions = ">=3.14"
+groups = ["main"]
+files = [
+    {file = "fpf_wagtail_common-0.4.0-py3-none-any.whl", hash = "sha256:47e7b0203c9b439f4310791575a891c4986f1e407c394e4bef881adac3ba4197"},
+]
+
+[package.dependencies]
+wagtail = ">=7.4,<8"
+
+[package.source]
+type = "url"
+url = "https://github.com/freedomofpress/fpf-wagtail-common/releases/download/v0.4.0/fpf_wagtail_common-0.4.0-py3-none-any.whl"
 
 [[package]]
 name = "google-api-core"
@@ -3893,4 +3911,4 @@ test = ["pytest"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14,<3.15"
-content-hash = "154725ddd50fbeb2376eb97473906a32fd10f0b09a097156195c9e7d4f95538d"
+content-hash = "cf60b557b049d5e889b7e0207f34d55d796da852cd077785acd789193aff598d"
