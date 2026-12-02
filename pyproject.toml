@@ -9,7 +9,7 @@ dependencies = [
     "django-modelcluster>=6.2.1",
     "django-storages[google]>=1.14.6",
     "django-webpack-loader",
-    "Django>=5.2.19,<6.0",
+    "Django>=5.2.20,<6.0",
     "djangorestframework",
     "factory_boy",
     "feedparser",
