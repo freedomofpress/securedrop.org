@@ -41,6 +41,10 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 30
+    groups:
+      pip-deps:
+        patterns: ['*']
+        update-types: ['minor', 'patch']
     allow:
       - dependency-type: 'all'
     commit-message:
@@ -64,6 +68,10 @@ updates:
     cooldown:
       default-days: 7
     open-pull-requests-limit: 30
+    groups:
+      npm-deps:
+        patterns: ['*']
+        update-types: ['minor', 'patch']
     allow:
       - dependency-type: 'all'
     commit-message:
