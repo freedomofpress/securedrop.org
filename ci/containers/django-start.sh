@@ -37,7 +37,9 @@ if [ "${DEPLOY_ENV}" == "dev" ] && [ -d ./develop-pkgs ]; then
 fi
 
 django_start() {
-    ./manage.py migrate
+    if [ "${DJANGO_SKIP_MIGRATIONS:-no}" != "yes" ]; then
+        ./manage.py migrate
+    fi
     if [ "${DJANGO_COLLECT_STATIC}" == "yes" ]; then
         ./manage.py collectstatic -c --noinput
     fi
