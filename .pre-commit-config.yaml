@@ -25,7 +25,7 @@ repos:
       - id: check-yaml
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -47,7 +47,7 @@ repos:
         files: '^common/static/images/'
 
   - repo: https://github.com/thibaudcolas/pre-commit-stylelint
-    rev: v18.0.0
+    rev: v18.1.0
     hooks:
       - id: stylelint
         files: \.scss$
@@ -56,13 +56,13 @@ repos:
           - stylelint-config-standard-scss
 
   - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v10.15.0
+    rev: v10.16.0
     hooks:
       - id: eslint
         files: \.(jsx?|mjs)$
         types: [file]
         additional_dependencies:
-          - eslint@10.15.0
+          - eslint@10.16.0
           - '@eslint/js@10.0.1'
           - eslint-plugin-import@2.32.0
           - globals@17.14.0
