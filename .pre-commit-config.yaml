@@ -23,6 +23,13 @@ repos:
       - id: check-json
       - id: check-toml
       - id: check-yaml
+        exclude: '^(.*/)?[^/]*compose[^/]*\.ya?ml$'
+      # Compose files use custom tags (`!reset`, `!override`) that check-yaml's
+      # safe loader rejects, so they are only checked for syntax.
+      - id: check-yaml
+        name: check yaml (syntax only)
+        args: [--unsafe]
+        files: '^(.*/)?[^/]*compose[^/]*\.ya?ml$'
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.17.6
@@ -39,38 +46,30 @@ repos:
         # Keep in sync with `png_paths` in the justfile
         files: '^common/static/images/'
 
-  - repo: https://github.com/kytta/mirrors-svgo
-    rev: v4.1.0
+  - repo: local
     hooks:
       - id: svgo
+        name: svgo
+        entry: node_modules/.bin/svgo
+        language: unsupported
+        types: [svg]
         # Keep in sync with `svg_paths` in the justfile
         files: '^common/static/images/'
 
-  - repo: https://github.com/thibaudcolas/pre-commit-stylelint
-    rev: v18.1.0
-    hooks:
       - id: stylelint
+        name: stylelint
+        entry: node_modules/.bin/stylelint
+        language: unsupported
         files: \.scss$
-        additional_dependencies:
-          - stylelint
-          - stylelint-config-standard-scss
 
-  - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: v10.16.0
-    hooks:
       - id: eslint
+        name: eslint
+        entry: node_modules/.bin/eslint
+        language: unsupported
         files: \.(jsx?|mjs)$
-        types: [file]
-        additional_dependencies:
-          - eslint@10.16.0
-          - '@eslint/js@10.0.1'
-          - eslint-plugin-import@2.32.0
-          - globals@17.14.0
 
-  - repo: https://github.com/JoC0de/pre-commit-prettier
-    rev: v3.10.1
-    hooks:
       - id: prettier
+        name: prettier
+        entry: node_modules/.bin/prettier --write --ignore-unknown
+        language: unsupported
         files: \.(jsx?|mjs)$
-        additional_dependencies:
-          - prettier

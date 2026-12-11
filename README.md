@@ -21,6 +21,7 @@ software on your machine:
   [podman](https://podman.io/docs/installation), with "compose"
   support
 - [just](https://github.com/casey/just)
+- [node](https://nodejs.org/en/download) for running pre-commit hooks
 
 ### Local Development instructions
 
