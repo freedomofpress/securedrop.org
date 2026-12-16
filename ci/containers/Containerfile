@@ -24,7 +24,8 @@ ARG NODE_IMAGE=docker.io/library/node:26.10.0-trixie@sha256:39cff0f037088f0d8faf
 ARG PYTHON_IMAGE=docker.io/library/python:3.14.8-slim-trixie@sha256:f85c5697265c178cc6887276c55fe16cf3d14ca35c3df6a5eab3b360534a55d2
 # sha256 for mcr.microsoft.com/playwright:v1.63.0-noble as of 2026-10-16
 # Should track @playwright/test in package-lock.json
-ARG PLAYWRIGHT_IMAGE=mcr.microsoft.com/playwright:v1.63.0-noble@sha256:eff16c30e6f3f4af0a03fa4b706120d5e9b0891c344a27d64559aff5900a4a27
+ARG PLAYWRIGHT_IMAGE=mcr.microsoft.com/playwright:v1.65.2-noble@sha256:d25b33f3d4d72b7cdc149823ebe8ced8df5d9cd2ceb543cfc92e1bfac071d2e5
+
 # sha256 for ghcr.io/oxipng/oxipng:v10.2.1 as of 2026-09-08.
 # Must stay in step with the oxipng pre-commit hook's `rev` in .pre-commit-config.yaml.
 ARG OXIPNG_IMAGE=ghcr.io/oxipng/oxipng:v10.2.1@sha256:5dec3e14566814807780eda0c7732fd77f2ce4fc12878ba71af9b408e97b3eb2

@@ -4,9 +4,9 @@ name = "securedrop.org"
 requires-python = ">=3.14,<3.15"
 dependencies = [
     "cryptography>=50.0.0",
-    "django-anymail[mailgun]>=15.0",
+    "django-anymail[mailgun]>=15.3",
     "django-csp>=3.7",
-    "django-modelcluster>=6.2.1",
+    "django-modelcluster>=6.5.1",
     "django-storages[google]>=1.14.6",
     "django-webpack-loader",
     "Django>=5.2.20,<6.0",
@@ -14,7 +14,7 @@ dependencies = [
     "factory_boy",
     "feedparser",
     "gunicorn>=26.0.0",
-    "lxml>=6.1.1",
+    "lxml>=6.2.1",
     "pillow>=12.3.0",
     "psycopg[binary]",
     "pygments>=2.20.0",
@@ -55,8 +55,8 @@ package-mode = false
 # group, not [dependency-groups]: Dependabot reports exact pins there as
 # "update_not_possible" and never bumps them (dependabot CLI v1.93.0).
 [tool.poetry.group.bootstrap.dependencies]
-poetry = "2.5.1"
-poetry-plugin-export = "1.10.1"
+poetry = "2.5.2"
+poetry-plugin-export = "1.10.2"
 
 [tool.ruff]
 exclude = [
