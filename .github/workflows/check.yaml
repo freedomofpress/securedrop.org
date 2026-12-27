@@ -78,7 +78,7 @@ jobs:
           persist-credentials: false
 
       - name: Install just
-        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
+        uses: taiki-e/install-action@8ec25d6ca4de8cb6c8261af8377a9b9bab4fa112 # v2.91.5
         with:
           tool: just
 
@@ -125,7 +125,7 @@ jobs:
             stack: true
     steps:
       - name: Install Docker
-        uses: docker/setup-docker-action@v5.7.0
+        uses: docker/setup-docker-action@v5.8.0
         with:
           version: ${{ env.VERSION_DOCKER }}
 
@@ -160,7 +160,7 @@ jobs:
           docker image tag "$IMAGE_NODE_URL" localhost/securedroporg-node
 
       - name: Install just
-        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
+        uses: taiki-e/install-action@8ec25d6ca4de8cb6c8261af8377a9b9bab4fa112 # v2.91.5
         with:
           tool: just
 
@@ -200,7 +200,7 @@ jobs:
       - build-prod
     steps:
       - name: Install Docker
-        uses: docker/setup-docker-action@v5.7.0
+        uses: docker/setup-docker-action@v5.8.0
         with:
           version: ${{ env.VERSION_DOCKER }}
 
@@ -252,7 +252,7 @@ jobs:
           preinstalled-runtimes: true
 
       - name: Install Docker
-        uses: docker/setup-docker-action@v5.7.0
+        uses: docker/setup-docker-action@v5.8.0
         with:
           version: ${{ env.VERSION_DOCKER }}
 
@@ -281,7 +281,7 @@ jobs:
           rm -rf "$RUNNER_TEMP/images"
 
       - name: Install just
-        uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
+        uses: taiki-e/install-action@8ec25d6ca4de8cb6c8261af8377a9b9bab4fa112 # v2.91.5
         with:
           tool: just
 
