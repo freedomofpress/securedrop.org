@@ -3,7 +3,7 @@ name = "securedrop.org"
 # Bounded to the minor version of PYTHON_IMAGE in ci/containers/Containerfile.
 requires-python = ">=3.14,<3.15"
 dependencies = [
-    "cryptography>=50.0.0",
+    "cryptography>=51.0.1",
     "django-anymail[mailgun]>=15.3",
     "django-csp>=3.7",
     "django-modelcluster>=6.5.1",
