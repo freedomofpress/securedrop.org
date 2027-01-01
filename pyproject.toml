@@ -17,7 +17,7 @@ dependencies = [
     "lxml>=6.2.1",
     "pillow>=12.3.0",
     "psycopg[binary]",
-    "pygments>=2.20.0",
+    "pygments>=2.21.1",
     "requests>=2.34.2",
     "structlog",
     "tinycss2",
@@ -28,7 +28,7 @@ dependencies = [
     "wagtail-honeypot",
     "wagtail-inventory",
     "wagtail-metadata>=5.0.0",
-    "wagtail>=7.4.3,<8.0",
+    "wagtail>=7.4.5,<8.0",
     "wagtailmedia>=0.14.5",
     "whitenoise",
     # fpf-wagtail-common builds wheel files and attaches them as assets on new releases.
@@ -55,7 +55,7 @@ package-mode = false
 # group, not [dependency-groups]: Dependabot reports exact pins there as
 # "update_not_possible" and never bumps them (dependabot CLI v1.93.0).
 [tool.poetry.group.bootstrap.dependencies]
-poetry = "2.5.2"
+poetry = "2.5.3"
 poetry-plugin-export = "1.10.2"
 
 [tool.ruff]
