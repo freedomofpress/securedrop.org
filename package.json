@@ -19,23 +19,23 @@
 		"baseline widely available"
 	],
 	"devDependencies": {
-		"@babel/core": "^8.1.5",
+		"@babel/core": "^8.1.9",
 		"@babel/preset-env": "^8.1.5",
 		"@eslint/js": "^9.39.5",
-		"@playwright/test": "1.65.2",
+		"@playwright/test": "1.66.1",
 		"babel-loader": "^10.1.1",
 		"eslint": "^9.39.5",
 		"eslint-plugin-import": "^2.32.0",
-		"globals": "^17.15.0",
-		"prettier": "^3.10.2",
+		"globals": "^17.15.1",
+		"prettier": "^3.10.3",
 		"sass": "^1.108.2",
-		"sass-loader": "^17.1.1",
-		"stylelint": "^18.1.0",
+		"sass-loader": "^17.2.0",
+		"stylelint": "^18.3.0",
 		"stylelint-config-standard-scss": "^18.0.0",
 		"svgo": "4.1.0",
-		"webpack": "^5.113.0",
+		"webpack": "^5.114.3",
 		"webpack-bundle-tracker": "^3.2.4",
-		"webpack-cli": "^7.3.1"
+		"webpack-cli": "^7.3.4"
 	},
 	"dependencies": {
 		"pdfobject": "^2.3.1"
