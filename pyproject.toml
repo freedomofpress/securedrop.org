@@ -41,7 +41,7 @@ dependencies = [
 dev = [
     "bandit>=1.7.7",
     "coverage",
-    "django-debug-toolbar>=8.0.0",
+    "django-debug-toolbar>=9.0.0",
     "ipdb>=0.13.9",
     "ruff",
     "vcrpy",
